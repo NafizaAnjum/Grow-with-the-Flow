@@ -156,19 +156,7 @@ http://localhost/Grow-with-the-Flow/
 
 ---
 
-## 👥 Collaboration
 
-This project is maintained collaboratively using Git and GitHub.
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository or get added as a collaborator.
-2. Create a new branch for your feature.
-3. Commit your changes.
-4. Push your branch.
-5. Submit a Pull Request.
-
----
 
 ## 🎯 Project Objective
 
@@ -179,7 +167,7 @@ The main objective of Grow with the Flow is to make career development more stru
 ## 👩‍💻 Project Contributors
 
 - Nafiza Anjum
-- Add other team members here
+- Mst. Kamrunnahar Ruma
 
 ---
 
